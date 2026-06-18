@@ -1,0 +1,36 @@
+/* ===== FOOTER ===== */
+footer {
+    background: rgba(10, 10, 15, 0.9);
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding: 24px 0;
+    margin-top: 40px;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.footer-copy p {
+    color: #666;
+    font-size: 13px;
+}
+.footer-links {
+    display: flex;
+    gap: 20px;
+}
+.footer-links a {
+    color: #888;
+    font-size: 13px;
+    transition: 0.3s;
+}
+.footer-links a:hover {
+    color: #f9d423;
+}
+@media (max-width: 600px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}

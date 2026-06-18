@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLBB.Guide — Боевые заклинания</title>
+    <link rel="icon" href="assets/images/ui/icon.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/spells.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="spells-banner">
+            <div class="container">
+                <div class="banner-content">
+                    <h1>⚡ Боевые заклинания <span>MLBB</span></h1>
+                    <p>Выбери правильное заклинание для своего героя и получи преимущество в бою</p>
+                </div>
+                <div class="banner-image">
+                    <img src="assets/images/ui/spells-banner.png" alt="Боевые заклинания MLBB" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="spells-catalog">
+            <div class="container">
+                <div class="catalog-header">
+                    <h2>Все заклинания</h2>
+                </div>
+
+                <!-- Фильтры -->
+                <div class="filters-bar">
+                    <input type="text" id="searchSpell" placeholder="🔍 Поиск по названию..." class="filter-input">
+                    <select id="typeSpellFilter" class="filter-select">
+                        <option value="all">Все типы</option>
+                        <!-- Заполняется через JS -->
+                    </select>
+                    <button id="resetSpellFilters" class="btn btn-outline">Сбросить</button>
+                </div>
+
+                <div class="result-count" id="spellResultCount">Найдено: 0 заклинаний</div>
+
+                <div id="spellsGrid" class="spells-grid">
+                    <!-- Заполняется через JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/common.js"></script>
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/data/spells.js"></script>
+    <script src="js/spells.js"></script>
+</body>
+</html>

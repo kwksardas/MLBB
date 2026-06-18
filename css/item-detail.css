@@ -1,0 +1,112 @@
+.item-detail {
+    padding: 30px 0 60px;
+}
+.detail-header {
+    margin-bottom: 30px;
+}
+.back-btn {
+    font-size: 15px;
+    padding: 8px 20px;
+}
+
+.item-profile {
+    background: rgba(255,255,255,0.03);
+    border-radius: 24px;
+    padding: 30px;
+    border: 1px solid rgba(255,255,255,0.06);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+.item-avatar {
+    flex: 0 0 160px;
+    text-align: center;
+}
+.item-avatar img {
+    max-width: 100%;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.04);
+    padding: 12px;
+}
+.item-info {
+    flex: 1;
+}
+.item-info h1 {
+    font-size: 36px;
+    font-weight: 900;
+    background: linear-gradient(135deg, #fff, #f9d423);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 6px;
+}
+.item-info .item-type-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.08);
+    padding: 4px 18px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+.item-price-big {
+    font-size: 22px;
+    font-weight: 700;
+    color: #f9d423;
+    margin-bottom: 16px;
+}
+.item-stats-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.item-stat {
+    background: rgba(255,255,255,0.04);
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+.item-stat strong {
+    color: #f9d423;
+}
+.item-passive-block {
+    background: rgba(255,215,0,0.05);
+    border-left: 4px solid #f9d423;
+    padding: 16px 20px;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+.item-passive-block h3 {
+    color: #f9d423;
+    margin-bottom: 6px;
+    font-size: 18px;
+}
+.item-passive-block p {
+    color: #ccc;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.not-found {
+    text-align: center;
+    padding: 60px 0;
+    color: #888;
+}
+.not-found h2 {
+    font-size: 32px;
+    color: #fff;
+    margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+    .item-profile {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .item-stats-list {
+        grid-template-columns: 1fr;
+    }
+}

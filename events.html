@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLBB.Guide — События 2026</title>
+    <link rel="icon" href="assets/images/ui/icon.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/events.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="events-banner">
+            <div class="container">
+                <div class="banner-content">
+                    <h1>📅 События <span>MLBB 2026</span></h1>
+                    <p>Все внутриигровые ивенты, коллаборации и киберспортивные турниры в одном месте</p>
+                </div>
+                <div class="banner-image">
+                    <img src="assets/images/ui/events-banner.png" alt="События MLBB" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="events-catalog">
+            <div class="container">
+                <div class="catalog-header">
+                    <h2>Календарь событий</h2>
+                </div>
+
+                <!-- Фильтры -->
+                <div class="filters-bar">
+                    <input type="text" id="searchEvent" placeholder="🔍 Поиск по названию..." class="filter-input">
+                    <select id="typeFilter" class="filter-select">
+                        <option value="all">Все типы</option>
+                        <option value="in-game">Внутриигровые</option>
+                        <option value="collaboration">Коллаборации</option>
+                        <option value="esports">Киберспорт</option>
+                    </select>
+                    <select id="statusFilter" class="filter-select">
+                        <option value="all">Все статусы</option>
+                        <option value="active">Активные сейчас</option>
+                        <option value="upcoming">Предстоящие</option>
+                        <option value="ended">Завершённые</option>
+                    </select>
+                    <button id="resetEventFilters" class="btn btn-outline">Сбросить</button>
+                </div>
+
+                <div class="result-count" id="eventResultCount">Найдено: 0 событий</div>
+
+                <div id="eventsGrid" class="events-grid">
+                    <!-- Заполняется через JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/common.js"></script>
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/data/events.js"></script>
+    <script src="js/events.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLBB.Guide — главная</title>
+    <!-- Фавикон (иконка на вкладке) -->
+    <link rel="icon" href="assets/images/ui/icon.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Шапка загружается из шаблона -->
+    <div id="header-placeholder"></div>
+
+    <main>
+        <!-- Баннер -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Твой гид в мире <span>Mobile Legends</span></h1>
+                    <p>Актуальные тир-листы, база героев, предметов, событий и аналитика — всё для победы.</p>
+                    <a href="heroes.html" class="btn btn-primary">Смотреть героев</a>
+                </div>
+                <div class="hero-banner">
+                    <!-- Локальный баннер, который вы загрузили -->
+                    <img src="assets/images/ui/banner-placeholder1.png" alt="MLBB баннер" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Тир-лист (топ героев) -->
+        <section class="tier-list">
+            <div class="container">
+                <h2>🔥 Мета-герои</h2>
+                <p class="section-subtitle">Топ-5 героев текущего патча с самым высоким винрейтом</p>
+                <div class="tier-grid" id="tierGrid">
+                    <!-- Заполняется через JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Быстрая статистика -->
+        <section class="quick-stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-number">120+</span>
+                        <span class="stat-label">Героев</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">100M+</span>
+                        <span class="stat-label">Игроков</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">1.8.XX</span>
+                        <span class="stat-label">Текущий патч</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">6</span>
+                        <span class="stat-label">Ролей</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Герои по ролям -->
+        <section class="roles-section">
+            <div class="container">
+                <h2>Герои по ролям</h2>
+                <div class="roles-grid">
+                    <a href="heroes.html?role=Танк" class="role-card tank">🛡️ Танк</a>
+                    <a href="heroes.html?role=Боец" class="role-card fighter">⚔️ Боец</a>
+                    <a href="heroes.html?role=Убийца" class="role-card assassin">🗡️ Убийца</a>
+                    <a href="heroes.html?role=Маг" class="role-card mage">🔮 Маг</a>
+                    <a href="heroes.html?role=Стрелок" class="role-card marksman">🏹 Стрелок</a>
+                    <a href="heroes.html?role=Поддержка" class="role-card support">💚 Поддержка</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Последние новости -->
+        <section class="latest-news">
+            <div class="container">
+                <h2>📰 Последние новости</h2>
+                <div class="news-grid" id="newsGrid">
+                    <!-- Заполняется через JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал загружается из шаблона -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Скрипты -->
+    <script src="js/common.js"></script>
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/data/heroes.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLBB.Guide — Сборки героев</title>
+    <link rel="icon" href="assets/images/ui/icon.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/builds.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="builds-catalog">
+            <div class="container">
+                <h1>🏆 Популярные сборки</h1>
+                <p class="section-subtitle">Рекомендуемые предметы, заклинания и эмблемы для каждого героя</p>
+
+                <!-- Фильтры -->
+                <div class="filters-bar">
+                    <input type="text" id="searchBuild" placeholder="🔍 Найти героя..." class="filter-input">
+                    <select id="roleBuildFilter" class="filter-select">
+                        <option value="all">Все роли</option>
+                        <!-- Заполняется через JS -->
+                    </select>
+                    <button id="resetBuildFilters" class="btn btn-outline">Сбросить</button>
+                </div>
+
+                <div class="result-count" id="buildResultCount">Найдено: 0 сборок</div>
+
+                <div id="buildsGrid" class="builds-grid">
+                    <!-- Заполняется через JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/common.js"></script>
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/data/heroes.js"></script>
+    <script src="js/data/items.js"></script>
+    <script src="js/builds.js"></script>
+</body>
+</html>

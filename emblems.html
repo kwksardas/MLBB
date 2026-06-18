@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLBB.Guide — Эмблемы</title>
+    <link rel="icon" href="assets/images/ui/icon.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/emblems.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="emblems-banner">
+            <div class="container">
+                <div class="banner-content">
+                    <h1>🏅 Эмблемы <span>MLBB</span></h1>
+                    <p>Выбери правильную эмблему для своего героя и усиль его способности</p>
+                </div>
+                <div class="banner-image">
+                    <img src="assets/images/ui/emblems-banner.png" alt="Эмблемы MLBB" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="emblems-catalog">
+            <div class="container">
+                <div class="catalog-header">
+                    <h2>Все эмблемы</h2>
+                </div>
+
+                <div class="filters-bar">
+                    <input type="text" id="searchEmblem" placeholder="🔍 Поиск по названию..." class="filter-input">
+                    <button id="resetEmblemFilters" class="btn btn-outline">Сбросить</button>
+                </div>
+
+                <div class="result-count" id="emblemResultCount">Найдено: 0 эмблем</div>
+
+                <div id="emblemsGrid" class="emblems-grid">
+                    <!-- Заполняется через JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/common.js"></script>
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/data/emblems.js"></script>
+    <script src="js/emblems.js"></script>
+</body>
+</html>

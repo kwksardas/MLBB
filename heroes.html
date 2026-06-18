@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLBB.Guide — Герои</title>
+    <link rel="icon" href="assets/images/ui/icon.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/heroes.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <!-- Баннер -->
+        <section class="heroes-banner">
+            <div class="container">
+                <div class="banner-content">
+                    <h1>Все герои <span>Mobile Legends</span></h1>
+                    <p>Выбери своего идеального героя, изучи его навыки и стань мастером!</p>
+                </div>
+                <div class="banner-image">
+                    <img src="assets/images/ui/heroes-banner.png" alt="Герои MLBB" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Тир-лист мини (топ-5 по винрейту) -->
+        <section class="tier-list-mini">
+            <div class="container">
+                <h2>🔥 Топ-5 героев по винрейту</h2>
+                <div class="tier-mini-grid" id="tierMiniGrid">
+                    <!-- Заполняется через JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Каталог героев -->
+        <section class="heroes-catalog">
+            <div class="container">
+                <div class="catalog-header">
+                    <h2>Каталог героев</h2>
+                    <div class="view-toggle">
+                        <button id="gridViewBtn" class="view-btn active" title="Сетка">▦</button>
+                        <button id="listViewBtn" class="view-btn" title="Список">☰</button>
+                    </div>
+                </div>
+
+                <!-- Быстрые фильтры по ролям -->
+                <div class="quick-filters" id="quickFilters">
+                    <button class="quick-filter active" data-role="all">Все</button>
+                    <button class="quick-filter" data-role="Танк">🛡️ Танк</button>
+                    <button class="quick-filter" data-role="Боец">⚔️ Боец</button>
+                    <button class="quick-filter" data-role="Убийца">🗡️ Убийца</button>
+                    <button class="quick-filter" data-role="Маг">🔮 Маг</button>
+                    <button class="quick-filter" data-role="Стрелок">🏹 Стрелок</button>
+                    <button class="quick-filter" data-role="Поддержка">💚 Поддержка</button>
+                </div>
+
+                <!-- Фильтры и поиск -->
+                <div class="filters-bar">
+                    <input type="text" id="searchHero" placeholder="🔍 Поиск по имени..." class="filter-input">
+                    <select id="difficultyFilter" class="filter-select">
+                        <option value="all">Любая сложность</option>
+                        <option value="1">★ Низкая</option>
+                        <option value="2">★★ Средняя</option>
+                        <option value="3">★★★ Высокая</option>
+                    </select>
+                    <select id="sortFilter" class="filter-select">
+                        <option value="name-asc">По имени (А–Я)</option>
+                        <option value="name-desc">По имени (Я–А)</option>
+                        <option value="winrate-desc">По винрейту (сначала высокий)</option>
+                        <option value="winrate-asc">По винрейту (сначала низкий)</option>
+                        <option value="price-desc">По цене (дорогие)</option>
+                        <option value="price-asc">По цене (дешёвые)</option>
+                    </select>
+                    <button id="resetFilters" class="btn btn-outline">Сбросить</button>
+                </div>
+
+                <!-- Счётчик и пагинация -->
+                <div class="catalog-controls">
+                    <div id="resultCount" class="result-count">Найдено: 0 героев</div>
+                    <div class="pagination" id="pagination"></div>
+                </div>
+
+                <!-- Сетка героев -->
+                <div id="heroesContainer" class="heroes-grid">
+                    <!-- Заполняется через JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/common.js"></script>
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/data/heroes.js"></script>
+    <script src="js/heroes.js"></script>
+</body>
+</html>
